@@ -1,0 +1,74 @@
+{
+  "password": {
+    "password_length": 19,
+    "score": 8,
+    "max_score": 8,
+    "strength": "Strong",
+    "checks": {
+      "length_8": true,
+      "length_12": true,
+      "uppercase": true,
+      "lowercase": true,
+      "digits": true,
+      "special": true,
+      "no_spaces": true
+    },
+    "suggestions": []
+  },
+  "website": {
+    "url": "https://example.com",
+    "https": true,
+    "ssl": {
+      "valid": true,
+      "expires": "Aug 29 21:41:26 2026 GMT",
+      "days_remaining": 75,
+      "issuer": {
+        "countryName": "US",
+        "organizationName": "SSL Corporation",
+        "commonName": "Cloudflare TLS Issuing ECC CA 3"
+      }
+    },
+    "headers": {
+      "Strict-Transport-Security": false,
+      "Content-Security-Policy": false,
+      "X-Frame-Options": false,
+      "X-Content-Type-Options": false,
+      "Referrer-Policy": false,
+      "Permissions-Policy": false
+    },
+    "missing_headers": [
+      "Strict-Transport-Security",
+      "Content-Security-Policy",
+      "X-Frame-Options",
+      "X-Content-Type-Options",
+      "Referrer-Policy",
+      "Permissions-Policy"
+    ]
+  },
+  "port_scan": {
+    "host": "127.0.0.1",
+    "ip": "127.0.0.1",
+    "open_ports": [
+      {
+        "port": 80,
+        "service": "HTTP"
+      },
+      {
+        "port": 135,
+        "service": "Unknown"
+      },
+      {
+        "port": 445,
+        "service": "SMB"
+      }
+    ],
+    "total_open": 3
+  },
+  "file_hash": {
+    "file": "toolkit.py",
+    "size_bytes": 20144,
+    "md5": "b453faa00f2714325a6a958048b92a5b",
+    "sha1": "7bc02b1731e76f31cfd611e1b45ac8a9388c219d",
+    "sha256": "47df40ad501400484d21508209f8970cb8f220356dbd7e4571c1055ecdb46ecc"
+  }
+}
